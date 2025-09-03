@@ -1,0 +1,6 @@
+langgraph==0.6.6
+pydantic-ai==0.7.5
+galileo==1.16.0
+typing-extensions==4.15.0
+langchain-tavily==0.2.11
+snaptrade-python-sdk==11.0.126
